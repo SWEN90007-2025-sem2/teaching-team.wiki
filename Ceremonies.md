@@ -1,6 +1,6 @@
 # Sprint Planning
 
-** You don't need to document your project this way. This is just a guideline in case you're in search of one. You can organise your project deliverable based on user stories / requirements and keep track of them during the semester. **
+**You don't need to document your project this way. This is just a guideline in case you're in search of one. You can organise your project deliverable based on user stories / requirements and keep track of them during the semester.**
 
 Sprint Details
 - **Sprint Number:** [Sprint #]
