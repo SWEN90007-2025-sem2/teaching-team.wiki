@@ -1,8 +1,6 @@
-Welcome to COMP90082: Software Project Wiki 🎯
+Welcome to the **SWEN90007 Software Design and Architecture** wiki!
 
 📌 **About This Wiki**
-
-Welcome to the **SWEN90007 Software Design and Architecture** wiki!
 
 This space serves as a central hub for examples on project documentation, good practices, and resources to help you succeed in your software project journey. 
 
