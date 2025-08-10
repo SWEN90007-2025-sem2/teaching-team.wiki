@@ -25,9 +25,9 @@ The templates provided in this wiki are **guidelines** to help you structure you
 🔹 **Available Templates**
 | Template | Description |
 |----------|------------|
-| [Sprint Planning]() | Helps teams plan their sprint goals, backlog, and commitments. |
-| [Sprint Review]() | A retrospective summary of what was completed and reviewed. |
-| [Meeting Notes]() | A simple template to document key meeting discussions and action items. |
+| [Sprint Planning](https://github.com/SWEN90007-2025-sem2/teaching-team/wiki/Ceremonies#sprint-planning) | Helps teams plan their sprint goals, backlog, and commitments. |
+| [Sprint Review](https://github.com/SWEN90007-2025-sem2/teaching-team/wiki/Ceremonies#sprint-review) | A retrospective summary of what was completed and reviewed. |
+| [Meeting Notes](https://github.com/SWEN90007-2025-sem2/teaching-team/wiki/Meetings#meeting-notes) | A simple template to document key meeting discussions and action items. |
 
 ---
 
